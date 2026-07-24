@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Automatic Attendance Management System Using Face Recognition & Liveness Detection
 
 An enterprise-grade, full-stack AI-powered Attendance Management System featuring real-time webcam face recognition, anti-spoofing dynamic liveness challenges, AES-256 encrypted vector embedding storage, and comprehensive SaaS analytics.
@@ -74,3 +75,6 @@ Detailed architecture diagrams, API specifications, and database schema document
 - [API Documentation](./docs/API_DOCUMENTATION.md)
 - [Architecture & Flowchart](./docs/ARCHITECTURE.md)
 - [Database Schema & ER Diagram](./docs/DATABASE_SCHEMA.md)
+=======
+# Automatic-Attendance-Management-System-Using-Face-Recognition-
+>>>>>>> 78c4eb68af12eb3424012f526fb5348044888802
